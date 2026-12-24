@@ -5,7 +5,7 @@
                       "parameters":  {
                                          "public":  true,
                                          "authentication":  "basicAuth",
-                                         "initialMessages":  "Hi there! ðŸ‘‹\n\nI\u0027m Seekora, your intelligent AI research and search assistant.\n\nI can search the web, explore topics, answer questions, and provide relevant information with reliable sources.\n\nWhat would you like to explore today?",
+                                         "initialMessages":  "Hi there!👋\n\nI\u0027m Seekora, your intelligent AI research and search assistant.\n\nI can search the web, explore topics, answer questions, and provide relevant information with reliable sources.\n\nWhat would you like to explore today?",
                                          "options":  {
                                                          "inputPlaceholder":  "Ask Seekora anything...",
                                                          "subtitle":  "Your intelligent AI research and search companion.",
